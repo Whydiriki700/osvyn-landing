@@ -255,6 +255,7 @@
     white-space: nowrap; margin-top: 2px;
   }
   .msg-badge.muse { background: var(--accent-soft); color: var(--accent); border: 1px solid #bfdbfe; }
+  .disc { display: inline-block; margin-top: 8px; padding: 3px 10px; border-radius: 999px; background: #ecfdf5; color: #059669; border: 1px solid #a7f3d0; font-weight: 700; font-size: 12.5px; letter-spacing: .02em; }
   .promo-lbl { display: inline-block; margin-top: 14px; padding: 7px 14px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); border: 1px solid #bfdbfe; font-weight: 700; font-size: 13.5px; letter-spacing: .02em; }
   .balon {
     border: 1px solid var(--border); background: #fafafa;
@@ -787,6 +788,7 @@
         <div>
           <div class="tingkat">FOUNDING</div>
           <div class="rp" data-i18n="rpF">$15.20<s>$19</s></div>
+          <span class="disc" data-i18n="discF">Launch discount 20%</span>
           <div class="ket" data-i18n="ketF">Monthly subscription &middot; 1 PC &middot; 3 linked social accounts &middot; auto-post included</div>
           <p class="isi-kartu" data-i18n="isiF">For your first accounts, with the full Hub inside: profiles, Split View, and the social composer. Updates and fixes are included while your subscription is active.</p>
         </div>
@@ -798,6 +800,7 @@
         <div>
           <div class="tingkat">PERSONAL</div>
           <div class="rp" data-i18n="rpP">$31.20<s>$39</s></div>
+          <span class="disc" data-i18n="discP">Launch discount 20%</span>
           <div class="ket" data-i18n="ketP">Monthly subscription &middot; 1 PC &middot; 10 linked social accounts &middot; auto-post included</div>
           <p class="isi-kartu" data-i18n="isiP">The main choice for daily users. The agent Bridge and Activity, Pool-ready profiles, and every Hub update while your subscription is active.</p>
         </div>
@@ -808,6 +811,7 @@
         <div>
           <div class="tingkat">BUNDLE STUDIO</div>
           <div class="rp" data-i18n="rpB">$63.20<s>$79</s></div>
+          <span class="disc" data-i18n="discB">Launch discount 20%</span>
           <div class="ket" data-i18n="ketB">Monthly subscription &middot; 2 PCs &middot; 30 linked social accounts &middot; auto-post included</div>
           <p class="isi-kartu" data-i18n="isiB">For small teams and creators. Licenses for 2 PCs, a ready-to-use Multi-Agent System Template, a profile setup guide, and priority email support while your subscription is active.</p>
         </div>
@@ -818,6 +822,7 @@
         <div>
           <div class="tingkat">POOL</div>
           <div class="rp" data-i18n="rpPool">$119.20<s>$149</s></div>
+          <span class="disc" data-i18n="discPool">Launch discount 20%</span>
           <div class="ket" data-i18n="ketPool">Monthly subscription &middot; 1 PC &middot; 100 linked social accounts &middot; auto-post included</div>
           <p class="isi-kartu" data-i18n="isiPool">The full Hub tier: profiles in one shared space with the account pool switched on. With Pool Source you choose the main supplier profile and which profiles get priority.</p>
         </div>
@@ -985,13 +990,13 @@
     c4: '<b>Dukungan email prioritas</b> (Bundle Studio)',
     kHarga: 'Harga', hH2: 'Langganan per bulan. Promo peluncuran pertama.', promoLbl: 'Promo peluncuran pertama: harga khusus Indonesia',
     hLead: 'Harga untuk Indonesia. Akun Muse tidak termasuk. Setiap profil masuk dengan akun milik pembeli sendiri.',
-    rpF: 'Rp129.000<s>Rp179.000</s>', ketF: 'Langganan per bulan &middot; 1 PC &middot; 3 akun sosial tertaut &middot; auto-post termasuk',
+    rpF: 'Rp129.000<s>Rp179.000</s>', discF: 'Diskon 28%', ketF: 'Langganan per bulan &middot; 1 PC &middot; 3 akun sosial tertaut &middot; auto-post termasuk',
     isiF: 'Untuk akun pertama Anda, dengan Hub penuh di dalamnya: profil, Split View, dan komposer sosial. Pembaruan dan perbaikan termasuk selama langganan Anda aktif.',
-    rpP: 'Rp209.000<s>Rp349.000</s>', ketP: 'Langganan per bulan &middot; 1 PC &middot; 10 akun sosial tertaut &middot; auto-post termasuk',
+    rpP: 'Rp209.000<s>Rp349.000</s>', discP: 'Diskon 40%', ketP: 'Langganan per bulan &middot; 1 PC &middot; 10 akun sosial tertaut &middot; auto-post termasuk',
     isiP: 'Pilihan utama untuk pengguna harian. Bridge agen dan Aktivitas, profil siap Pool, dan setiap pembaruan Hub selama langganan Anda aktif.',
-    rpB: 'Rp349.000<s>Rp699.000</s>', ketB: 'Langganan per bulan &middot; 2 PC &middot; 30 akun sosial tertaut &middot; auto-post termasuk',
+    rpB: 'Rp349.000<s>Rp699.000</s>', discB: 'Diskon 50%', ketB: 'Langganan per bulan &middot; 2 PC &middot; 30 akun sosial tertaut &middot; auto-post termasuk',
     isiB: 'Untuk tim kecil dan kreator. Lisensi 2 PC, Template Sistem Multi-Agent siap pakai, panduan penataan profil, dan dukungan email prioritas selama langganan Anda aktif.',
-    rpPool: 'Rp519.000<s>Rp1.299.000</s>', ketPool: 'Langganan per bulan &middot; 1 PC &middot; 100 akun sosial tertaut &middot; auto-post termasuk',
+    rpPool: 'Rp519.000<s>Rp1.299.000</s>', discPool: 'Diskon 60%', ketPool: 'Langganan per bulan &middot; 1 PC &middot; 100 akun sosial tertaut &middot; auto-post termasuk',
     isiPool: 'Tingkat Hub penuh: profil dalam satu ruang bersama dengan pool akun aktif. Lewat Pool Source Anda memilih profil pemasok utama dan profil mana yang diprioritaskan.',
     rpSuite: 'Rp1.490.000', ketSuite: 'Langganan per bulan &middot; 1 PC + Android &middot; auto-post termasuk',
     isiSuite: 'Semua isi Pool, ditambah Osvyn Mobile dengan 50 profil di Android: notifikasi dua arah, clipboard universal, dan makro dari HP Anda. Satu langganan mencakup Windows dan Android.',
