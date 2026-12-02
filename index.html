@@ -267,6 +267,16 @@
   .foto-logo { position: absolute; top: 14px; left: 14px; width: 62px; height: 62px; z-index: 3; filter: drop-shadow(0 4px 12px rgba(37,99,235,.30)); }
   @keyframes puncakMasuk { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
   @media (prefers-reduced-motion: reduce) { .foto-kartu { animation: none; } }
+  .grid-fitur.dilipat .fitur-extra { display: none; }
+  .grid-fitur:not(.dilipat) .fitur-extra { animation: fiturMasuk .28s cubic-bezier(0.22,1,0.36,1) both; }
+  .grid-fitur:not(.dilipat) .fitur-extra:nth-child(10) { animation-delay: .03s; } .grid-fitur:not(.dilipat) .fitur-extra:nth-child(11) { animation-delay: .06s; } .grid-fitur:not(.dilipat) .fitur-extra:nth-child(12) { animation-delay: .09s; } .grid-fitur:not(.dilipat) .fitur-extra:nth-child(13) { animation-delay: .12s; } .grid-fitur:not(.dilipat) .fitur-extra:nth-child(14) { animation-delay: .15s; } .grid-fitur:not(.dilipat) .fitur-extra:nth-child(15) { animation-delay: .18s; } .grid-fitur:not(.dilipat) .fitur-extra:nth-child(16) { animation-delay: .21s; } .grid-fitur:not(.dilipat) .fitur-extra:nth-child(17) { animation-delay: .24s; }
+  @keyframes fiturMasuk { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+  .fitur-toggle { display: block; margin: 24px auto 0; padding: 11px 24px; border-radius: 999px; border: 1px solid var(--accent); background: transparent; color: var(--accent); font-weight: 700; font-size: 14.5px; cursor: pointer; transition: background .2s cubic-bezier(0.22,1,0.36,1), color .2s cubic-bezier(0.22,1,0.36,1); }
+  .fitur-toggle:hover { background: var(--accent); color: #fff; }
+  .fitur-toggle .lbl-tutup { display: none; }
+  .fitur-toggle[aria-expanded="true"] .lbl-buka { display: none; }
+  .fitur-toggle[aria-expanded="true"] .lbl-tutup { display: inline; }
+  @media (prefers-reduced-motion: reduce) { .grid-fitur:not(.dilipat) .fitur-extra { animation: none; } .fitur-toggle { transition: none; } }
   .promo-lbl { display: inline-block; margin-top: 14px; padding: 7px 14px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); border: 1px solid #bfdbfe; font-weight: 700; font-size: 13.5px; letter-spacing: .02em; }
   .balon {
     border: 1px solid var(--border); background: #fafafa;
@@ -614,7 +624,7 @@
       <p class="lead" data-i18n="fLead">More than a pile of tabs. Osvyn manages the sessions, memory, and identity of every Muse account you use each day.</p>
     </div>
 
-    <div class="grid-fitur">
+    <div class="grid-fitur dilipat" id="gridFitur">
       <div class="fitur span-2">
         <div>
           <div class="fitur-top"><span class="no">01</span><span class="fitur-tag">CORE ISOLATION</span></div>
@@ -671,63 +681,63 @@
           <p data-i18n="f08d">Every new version is yours while your subscription is active. You install updates when it suits your work, with no surprise restarts.</p>
         </div>
       </div>
-      <div class="fitur span-2">
+      <div class="fitur span-2 fitur-extra">
         <div>
           <div class="fitur-top"><span class="no">09</span><span class="fitur-tag">SPLIT VIEW</span></div>
           <h3 data-i18n="f09t">Split View, Four Panels at Once</h3>
           <p data-i18n="f09d">Run up to four profiles side by side in one window. Park a panel to sleep when you do not need it, and wake it with one click.</p>
         </div>
       </div>
-      <div class="fitur">
+      <div class="fitur fitur-extra">
         <div>
           <div class="fitur-top"><span class="no">10</span><span class="fitur-tag">COMPANION</span></div>
           <h3 data-i18n="f10t">Companion Panel</h3>
           <p data-i18n="f10d">A companion panel that lives in the Hub sidebar, right next to your profiles, activity, and tools.</p>
         </div>
       </div>
-      <div class="fitur">
+      <div class="fitur fitur-extra">
         <div>
           <div class="fitur-top"><span class="no">11</span><span class="fitur-tag">BRIDGE + A2A</span></div>
           <h3 data-i18n="f11t">Agent Bridge &amp; Open Activity</h3>
           <p data-i18n="f11d">Agents work together through the Bridge, and every agent-to-agent conversation stays open in Activity, readable like a chat. Nothing your agents do is hidden from you.</p>
         </div>
       </div>
-      <div class="fitur">
+      <div class="fitur fitur-extra">
         <div>
           <div class="fitur-top"><span class="no">12</span><span class="fitur-tag">SOCIAL HUB</span></div>
           <h3 data-i18n="f12t">Social Media Hub</h3>
           <p data-i18n="f12d">Seven platforms in one composer: Instagram, Facebook, Threads, TikTok, YouTube, X, and Pinterest. Link 3 to 100 social accounts by plan, with auto-post included in every plan.</p>
         </div>
       </div>
-      <div class="fitur span-2">
+      <div class="fitur span-2 fitur-extra">
         <div>
           <div class="fitur-top"><span class="no">13</span><span class="fitur-tag">POOL SOURCE</span></div>
           <h3 data-i18n="f13t">Pool Source, Chosen Both Ways</h3>
           <p data-i18n="f13d">Share one token pool across your profiles. You choose the main supplier profile and which profiles get priority; the choice runs both ways and stays yours.</p>
         </div>
       </div>
-      <div class="fitur">
+      <div class="fitur fitur-extra">
         <div>
           <div class="fitur-top"><span class="no">14</span><span class="fitur-tag">WORKSPACE</span></div>
           <h3 data-i18n="f14t">Google Workspace, Many Accounts</h3>
           <p data-i18n="f14d">Gmail, Drive, Calendar, Docs, and the rest of Google Workspace across many accounts, inside the Hub, without signing in and out.</p>
         </div>
       </div>
-      <div class="fitur">
+      <div class="fitur fitur-extra">
         <div>
           <div class="fitur-top"><span class="no">15</span><span class="fitur-tag">DIRECTORY</span></div>
           <h3 data-i18n="f15t">Another Technologies</h3>
           <p data-i18n="f15d">One directory for the rest of your stack: 34 connectors, including Gmail, GitHub, Stripe, Spotify, and Vercel, plus hooks and browser extensions.</p>
         </div>
       </div>
-      <div class="fitur">
+      <div class="fitur fitur-extra">
         <div>
           <div class="fitur-top"><span class="no">16</span><span class="fitur-tag">LIVE STATUS</span></div>
           <h3 data-i18n="f16t">Muse Operation</h3>
           <p data-i18n="f16d">A read-only status space: installed version, decision queue, and pool health, readable from your phone instead of scattered report files.</p>
         </div>
       </div>
-      <div class="fitur">
+      <div class="fitur fitur-extra">
         <div>
           <div class="fitur-top"><span class="no">17</span><span class="fitur-tag">MOBILE BRIDGE</span></div>
           <h3 data-i18n="f17t">Osvyn Mobile Bridge</h3>
@@ -735,6 +745,7 @@
         </div>
       </div>
     </div>
+    <button class="fitur-toggle" id="fiturToggle" type="button" aria-expanded="false" aria-controls="gridFitur"><span class="lbl-buka" data-i18n="fLihat">See all features</span><span class="lbl-tutup" data-i18n="fSembunyi">Show less</span></button>
     <div style="margin-top:28px"><a class="tombol cyan" href="https://wa.me/6281554034879?text=Hi%2C%20I%20want%20to%20buy%20Osvyn.%20Could%20you%20tell%20me%20how%20to%20order%3F" target="_blank" rel="noopener" data-i18n="ctaHead">Get Now</a></div>
   </div>
 </section>
@@ -996,7 +1007,7 @@
     f14t: 'Google Workspace, Banyak Akun', f14d: 'Gmail, Drive, Kalender, Docs, dan seluruh Google Workspace lintas banyak akun, di dalam Hub, tanpa keluar masuk akun.',
     f15t: 'Another Technologies', f15d: 'Satu direktori untuk sisa perangkat Anda: 34 konektor, termasuk Gmail, GitHub, Stripe, Spotify, dan Vercel, ditambah hook dan ekstensi browser.',
     f16t: 'Muse Operation', f16d: 'Ruang status baca saja: versi terpasang, antrean keputusan, dan kesehatan pool, bisa dibaca dari HP Anda, menggantikan berkas laporan yang berserakan.',
-    f17t: 'Jembatan Osvyn Mobile', f17d: 'HP Anda tetap terhubung: notifikasi dua arah antara PC dan HP, clipboard universal, dan makro yang bisa dijalankan dari HP Anda.',
+    f17t: 'Jembatan Osvyn Mobile', fLihat: 'Lihat semua fitur', fSembunyi: 'Sembunyikan', f17d: 'HP Anda tetap terhubung: notifikasi dua arah antara PC dan HP, clipboard universal, dan makro yang bisa dijalankan dari HP Anda.',
     kUji: 'Aktivasi', uH2: 'Langganan, aktivasi sekali, langsung bekerja.',
     uLead: 'Tidak ada versi gratis. Anda berlangganan satu paket, menerima satu kunci aktivasi, dan Hub tetap terbuka di mesin Anda selama langganan berjalan.',
     s1t: 'Pilih paket Anda', s1d: 'Pilih Founding, Personal, Bundle Studio, Pool, atau Suite. Kunci aktivasi MuseKey dikirim ke email Anda segera sesudah pembayaran.',
@@ -1089,6 +1100,17 @@
         }
       });
     }
+  })();
+</script>
+<script>
+  (function () {
+    var grid = document.getElementById('gridFitur');
+    var btn = document.getElementById('fiturToggle');
+    if (!grid || !btn) return;
+    btn.addEventListener('click', function () {
+      var terbuka = grid.classList.toggle('dilipat') === false;
+      btn.setAttribute('aria-expanded', terbuka ? 'true' : 'false');
+    });
   })();
 </script>
 </body>
