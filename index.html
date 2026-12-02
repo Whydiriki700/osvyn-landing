@@ -259,6 +259,17 @@
   .hak li { font-size: 13.5px; line-height: 1.45; padding-left: 16px; position: relative; }
   .hak li::before { content: ''; position: absolute; left: 0; top: 7px; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
   .disc { display: inline-block; margin-top: 8px; padding: 3px 10px; border-radius: 999px; background: #ecfdf5; color: #059669; border: 1px solid #a7f3d0; font-weight: 700; font-size: 12.5px; letter-spacing: .02em; }
+  .puncak { position: relative; margin-top: 26px; }
+  .puncak-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 14px; }
+  .puncak-kartu { position: relative; border-radius: 18px; overflow: hidden; border: 1px solid #e5e7eb; box-shadow: 0 12px 32px rgba(15,23,42,.08); animation: puncakMasuk .6s cubic-bezier(0.22,1,0.36,1) both; }
+  .puncak-kartu.trio { aspect-ratio: 3/2; animation-delay: .08s; }
+  .puncak-kartu img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+  .puncak-kartu.hero img { object-position: 50% 78%; }
+  .puncak-logo { position: absolute; left: 33.333%; top: 50%; transform: translate(-50%,-50%); width: 74px; height: 74px; z-index: 3; filter: drop-shadow(0 6px 16px rgba(37,99,235,.35)); animation: puncakLogo .6s cubic-bezier(0.22,1,0.36,1) .16s both; }
+  @keyframes puncakMasuk { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes puncakLogo { from { opacity: 0; } to { opacity: 1; } }
+  @media (max-width: 720px) { .puncak-grid { grid-template-columns: 1fr; } .puncak-kartu.hero { aspect-ratio: 3/2; } .puncak-logo { position: static; transform: none; display: block; margin: 12px auto 0; animation: none; } }
+  @media (prefers-reduced-motion: reduce) { .puncak-kartu, .puncak-logo { animation: none; } }
   .promo-lbl { display: inline-block; margin-top: 14px; padding: 7px 14px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); border: 1px solid #bfdbfe; font-weight: 700; font-size: 13.5px; letter-spacing: .02em; }
   .balon {
     border: 1px solid var(--border); background: #fafafa;
@@ -489,6 +500,14 @@
     </nav>
   </div>
 </header>
+
+<div class="bungkus puncak">
+  <div class="puncak-grid">
+    <div class="puncak-kartu trio"><img src="maskot-trio.webp" alt="Osvyn Hub mascot with two companion profiles" width="1920" height="1280"></div>
+    <div class="puncak-kartu hero"><img src="maskot-hero.webp" alt="Osvyn Hub mascot with three companion profiles" width="1920" height="1280"></div>
+  </div>
+  <img class="puncak-logo" src="logo-muse.svg" alt="Muse" width="74" height="74">
+</div>
 
 <div class="bungkus hero">
   <div class="hero-top">
