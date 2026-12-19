@@ -1,26 +1,26 @@
 {
  "master": {
-  "versionName": "1.9.8",
-  "versionCode": 45,
-  "url": "https://drive.google.com/uc?export=download&id=1rGkzw7qtdlAFrFWqPWyI6bSJMcumG295",
-  "sha256": "d4630759b8b81d2ff90afb00bbf4be6e51f4a943449d2922d9f2b0a2639c63b1",
-  "ukuran": 1411756,
+  "versionName": "1.9.9",
+  "versionCode": 46,
+  "url": "https://drive.google.com/uc?export=download&id=19aYQ9hlfZJV3GMlFhttD2t-k_46in9g0",
+  "sha256": "be1a743e9278cffe2058bda15d9478fc82f7162e60e544e06cbd259b89607f8f",
+  "ukuran": 1415852,
   "catatan": {
-   "id": "Zona waktu per profil: bawaan dari negara config WireGuard, bisa diubah dan tersimpan, jam sistem ponsel tidak diubah. Bendera tiap config tetap kelihatan di listing.",
-   "en": "Timezone per profile: defaults to the WireGuard config country, can be changed and saved, the phone system clock is not changed. The flag for each config remains visible in the listing.",
-   "vi": "Múi giờ theo hồ sơ: mặc định từ quốc gia của cấu hình WireGuard, có thể thay đổi và lưu lại, giờ hệ thống điện thoại không bị thay đổi. Biểu tượng quốc gia của từng cấu hình vẫn hiển thị trong danh sách.",
-   "th": "โซนเวลาต่อโปรไฟล์: ค่าเริ่มต้นจากประเทศของคอนฟิก WireGuard สามารถเปลี่ยนแปลงและบันทึกได้ โดยนาฬิการะบบของโทรศัพท์จะไม่ถูกเปลี่ยน ธงของแต่ละคอนฟิกจะยังคงแสดงอยู่บนรายการ",
-   "ms": "Zon masa setiap profil: lalai daripada negara konfigurasi WireGuard, boleh diubah dan disimpan, jam sistem telefon tidak diubah. Bendera setiap konfigurasi kekal kelihatan dalam senarai.",
-   "fil": "Timezone bawat profile: default mula sa bansa ng WireGuard config, puwedeng baguhin at ise-save, hindi binabago ang oras ng system ng telepono. Makikita pa rin ang watawat ng bawat config sa listahan.",
-   "zh-Hans": "每个配置文件的时区：默认继承 WireGuard 配置文件所属国家，支持修改并保存，不会更改手机系统时间。各配置文件的国旗在列表中保持可见。",
-   "zh-Hant": "每個個人檔案的時區：預設使用 WireGuard 設定的國家/地區，可進行更改並儲存，手機系統時間不會被修改。每個設定的國旗會繼續顯示在列表中。",
-   "ja": "プロファイルごとのタイムゾーン：WireGuard 設定の国からデフォルトで設定され、変更して保存できます。スマートフォンのシステム時刻は変更されません。各設定の国旗はリストに引き続き表示されます。",
-   "ko": "프로필별 시간대: WireGuard 설정 국가를 기본값으로 하며, 변경 및 저장 가능하며 휴대폰 시스템 시간은 변경되지 않습니다. 각 설정의 국기는 목록에서 계속 표시됩니다.",
-   "hi": "प्रति प्रोफ़ाइल समय क्षेत्र: WireGuard कॉन्फ़िगरेशन देश से डिफ़ॉल्ट, बदला और सहेजा जा सकता है, फ़ोन की सिस्टम घड़ी नहीं बदली जाती। लिस्टिंग में प्रत्येक कॉन्फ़िगरेशन का झंडा दिखाई देता रहता है।",
-   "bn": "প্রতি প্রফাইলের সময় অঞ্চল: ওয়্যারগার্ড কনফিগারেশনের দেশ থেকে ডিফল্ট হিসেবে আসে, পরিবর্তন ও সংরক্ষণ করা যায়, ফোনের সিস্টেমের সময় পরিবর্তন হয় না। তালিকাটিতে প্রতিটি কনফিগারেশনের পতাকা দৃশ্যমান থাকে।",
-   "my": "ပရိုไฟล์အလိုက် အချိန်ဇုန်- WireGuard config နိုင်ငံမှ မူလအတိုင်းယူသည်၊ ပြောင်းလဲ၍ သိမ်းဆည်းနိုင်ပြီး ဖုန်းစနစ်နာရီ မပြောင်းလဲပါ။ config တိုင်း၏ အလံများကို စာရင်းတွင် ဆက်လက်မြင်ရမည်။",
-   "km": "តំបន់ពេលវេលា لكلប្រវត្តិរូប៖ ជាលំនាំដើមពីប្រទេសកំណត់រចនាសម្ព័ន្ធ WireGuard អាចផ្លាស់ប្តូរ និងរក្សាទុក ម៉ោងប្រព័ន្ធទូរស័ព្ទមិនត្រូវបានផ្លាស់ប្តូរទេ។ ទង់ជាតិរបស់កំណត់រចនាសម្ព័ន្ធនីមួយៗនៅតែអាចមើលឃើញក្នុងបញ្ជី។"
+   "id": "Dashboard Jaringan: config WireGuard berbendera besar, timezone per profil, impor config. Notifikasi keadaan Pool sunyi total tanpa nada dering.",
+   "en": "Network Dashboard: WireGuard config with large flag, timezone per profile, import config. Pool status notifications completely silent without ringtones.",
+   "vi": "Dashboard Jaringan: config WireGuard berbendera besar, timezone per profil, impor config. Notifikasi keadaan Pool sunyi total tanpa nada dering.",
+   "th": "แดชบอร์ดเครือข่าย: กำหนดค่า WireGuard ธงขนาดใหญ่,เขตเวลาต่อโปรไฟล์,นำเข้าการกำหนดค่า การแจ้งเตือนสถานะพูลเงียบสนิทไม่มีเสียงเรียกเข้า",
+   "ms": "Papan pemuka rangkaian: konfigurasi WireGuard berbendera besar, zon masa setiap profil, import konfigurasi. Pemberitahuan keadaan Kumpulan sunyi sepenuhnya tanpa nada dering.",
+   "fil": "Dashboard ng Network: may malaking bandera ang config ng WireGuard, timezone bawat profile, pag-import ng config. Tahimik nang lubusan ang notipikasyon sa estado ng Pool nang walang ringtone.",
+   "zh-Hans": "网络仪表盘：带有大标记的 WireGuard 配置、每个配置文件的时区、导入配置。池状态通知完全静音，无铃声。",
+   "zh-Hant": "網路儀表板：附帶大旗幟的 WireGuard 配置、每個個人檔案的時區、匯入配置。Pool 狀態通知完全靜音，無鈴聲。",
+   "ja": "ネットワークダッシュボード：フラグ付きWireGuard設定、プロファイルごとのタイムゾーン、設定のインポート。着信音なしの完全静音プール状態通知。",
+   "ko": "네트워크 대시보드: 대형 플래그 WireGuard 설정, 프로필별 시간대, 설정 가져오기. 벨소리 없는 완전한 무음 풀 상태 알림.",
+   "hi": "डैशबोर्ड नेटवर्क: बड़े फ़्लैग वाला वायरगार्ड कॉन्फ़िगरेशन, प्रति प्रोफ़ाइल समय क्षेत्र, कॉन्फ़िगरेशन आयात करें। पूल की स्थिति की सूचनाएं बिना किसी रिंगटोन के पूरी तरह शांत हैं।",
+   "bn": "নেটওয়ার্ক ড্যাশবোর্ড: বড় ফ্লাগযুক্ত WireGuard কনফিগ, প্রতি প্রোফাইলের টাইমজোন, কনফিগ ইম্পোর্ট। রিংটোন ছাড়াই পুলের অবস্থার নিঃশব্দ বিজ্ঞপ্তি।",
+   "my": "ကွန်ရက် ဒက်ရှ်ဘอร์ด- ကြီးမားသော အလံပါရှိသော WireGuard config၊ ပရိုไฟล์အလိုက် အချိန်ဇုန်နှင့် config တင်သွင်းခြင်း။ ရਿੰဂ်တೋನ್မပါဘဲ လုံးဝ တိတ်ဆိတ်သော Pool အခြေအနေ အသိပေးချက်များ။",
+   "km": "ផ្ទាំងគ្រប់គ្រងបណ្តាញ៖ កូដហ្វីហ្គារ WireGuard មានទង់ជាតិធំ, តំបន់ពេលវេនក្នុងមួយប្រូហ្វាល, នាំចូលកូដហ្វីហ្គារ។ ការជូនដំណឹងពីស្ថានភាព Pool គឺស្ងាត់ជ្រាបគ្មានសំឡេងរោទ៍។"
   },
-  "tandaTangan": "ASTTgBLHyjdFGLtS0z9g/OcWWjZuDw0qYWJjA6kcw9K5cYVb2QOwaK/2kZpQNCUaVsSAWT9F8AQI5IT2qgKLxyKDNaZiKAZpgcqpOKoYFfgMf3hTqc+HqpcUw/Ks/2K4cUYpfw/RfY2EUY/rly9Y0eGmf1upBRuthDBpzOp+ScGf0bfGV9XAUOLGNjkOZXVLKEMaVHq3/QTfqHPnNu10ROZrWuBpGWaYLgCV73vOpFAK0eiHfZ+u/blCogimu5HkE9h27NKw+/K5opqYR1U4bALRLD6yD20QYBfEKDCrNc0LVxQhdUTVtlymPmoFoqWkU9zrocHNL82DKw3tYk6YcQ=="
+  "tandaTangan": "Qh4j1Doay1kfDlNFzEezW5sUG39shMwrRdR0KvIGIc/mPfjaDElgnVlPoWfA5fqxUy5WZVqErlOYO6CPQig5/ExEId6/ezBBBjEy+7xPBKhel5PXFsu/0hFJgkd7HRxjbw4/OaBFQvqOW4CWi7VsCwrMZ/4uglx18lxnVH3V2NnehU4p4ylcu0LPxGdeMzLzIW5Dxddo7QEyb4hH4Endi8WzW9xbpOEJsgau69XdEhqU2kctNZiFDgjCtUhs4xyEK/mCLaazA8RxBuo7RnAke0h5A1SZJbf48CoKElhaHCvr6dQCxvaxsTpxzC2Er5r0GzNhJI1SaoAbFYWdGT8KkA=="
  }
 }
