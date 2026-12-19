@@ -1,26 +1,26 @@
 {
  "master": {
-  "versionName": "1.9.7",
-  "versionCode": 44,
-  "url": "https://drive.google.com/uc?export=download&id=18OkCIGK0fIBizcMZlYaQ9KwPFUVYvSdg",
-  "sha256": "a4d637f62e33f7944320b755f699abf3f5dc8dd59f312cc51ab4152e04f31308",
-  "ukuran": 1407660,
+  "versionName": "1.9.8",
+  "versionCode": 45,
+  "url": "https://drive.google.com/uc?export=download&id=1rGkzw7qtdlAFrFWqPWyI6bSJMcumG295",
+  "sha256": "d4630759b8b81d2ff90afb00bbf4be6e51f4a943449d2922d9f2b0a2639c63b1",
+  "ukuran": 1411756,
   "catatan": {
-   "id": "Update otomatis Lucky Flow: kartu penjelasan perubahan sama Desktop, unduh dan pasang di dalam aplikasi, verifikasi penanda tangan sebelum pasang. Empat belas bahasa dilengkapi.",
-   "en": "Lucky Flow automatic update: changelog card matches Desktop, download and install within the app, verify signer before installing. Fourteen languages supported.",
-   "vi": "Cập nhật tự động Lucky Flow: thẻ giải thích thay đổi giống Desktop, tải xuống và cài đặt trong ứng dụng, xác minh chữ ký trước khi cài đặt. Đã trang bị mười bốn ngôn ngữ.",
-   "th": "อัปเดตอัตโนมัติ Lucky Flow: การ์ดคำอธิบายการเปลี่ยนแปลงเช่นเดียวกับ Desktop ดาวน์โหลดและติดตั้งภายในแอปพลิเคชัน ตรวจสอบลายเซ็นก่อนติดตั้ง รองรับสิบสี่ภาษาแล้ว",
-   "ms": "Kemas kini automatik Lucky Flow: kad penjelasan perubahan sama seperti Desktop, muat turun dan pasang di dalam apl, sahkan penandatangan sebelum pasang. Empat belas bahasa disertakan.",
-   "fil": "Awtomatikong update ng Lucky Flow: pareho ang card ng pagpapaliwanag ng pagbabago sa Desktop, i-download at i-install sa loob ng app, beripikahin ang lumagda bago i-install. May kasamang labing-apat na wika.",
-   "zh-Hans": "Lucky Flow 自动更新：更改说明卡片与桌面端一致，应用内下载并安装，安装前验证签名。已支持十四种语言。",
-   "zh-Hant": "Lucky Flow 自動更新：變更說明卡片與 Desktop 相同，於應用程式內下載並安裝，安裝前進行簽章驗證。支援十四種語言。",
-   "ja": "Lucky Flow 自動アップデート：デスクトップ版と同じ変更解説カード、アプリ内でのダウンロードとインストール、インストール前の署名検証。14言語に対応。",
-   "ko": "Lucky Flow 자동 업데이트: 데스크톱과 동일한 변경 내용 설명 카드, 앱 내에서 다운로드 및 설치, 설치 전 서명 확인. 14개 언어 지원.",
-   "hi": "लकी फ्लो स्वचालित अपडेट: डेस्कटॉप के समान परिवर्तन स्पष्टीकरण कार्ड, इन-ऐप डाउनलोड और इंस्टॉल, इंस्टॉल करने से पहले हस्ताक्षरकर्ता का सत्यापन। चौदह भाषाएँ शामिल हैं।",
-   "bn": "Lucky Flow অটো-আপডেট: ডেস্কটপের মতোই পরিবর্তনের বিবরণ কার্ড, অ্যাপের ভেতরেই ডাউনলোড ও ইনস্টল, ইনস্টল করার আগে সিগনার যাচাইকরণ। চৌদ্দটি ভাষা অন্তর্ভুক্ত করা হয়েছে।",
-   "my": "Lucky Flow အလိုအလျောက် အပ်ဒိတ်- Desktop ကဲ့သို့ အပြောင်းအလဲရှင်းလင်းချက်ကတ်များ၊ အက်ပ်အတွင်း၌ပင် ဒေါင်းလုပ်ဆွဲပြီး ထည့်သွင်းပါ၊ မထည့်သွင်းမီ လက်မှတ်ကို စစ်ဆေးပါ။ ဘာသာစကား ၁၄ မျိုး ပါဝင်သည်။",
-   "km": "បច្ចុប្បន្នភាពស្វ័យប្រវត្តិនៃ Lucky Flow៖ កាតពន្យល់ពីការផ្លាស់ប្តូរដូច Desktop ទាញយក និងដំឡើងក្នុងកម្មវិធី ផ្ទៀងផ្ទាត់ហត្ថលេខាមុនពេលដំឡើង។ បំពាក់ដោយភាសាចំនួនដប់បួន។"
+   "id": "Zona waktu per profil: bawaan dari negara config WireGuard, bisa diubah dan tersimpan, jam sistem ponsel tidak diubah. Bendera tiap config tetap kelihatan di listing.",
+   "en": "Timezone per profile: defaults to the WireGuard config country, can be changed and saved, the phone system clock is not changed. The flag for each config remains visible in the listing.",
+   "vi": "Múi giờ theo hồ sơ: mặc định từ quốc gia của cấu hình WireGuard, có thể thay đổi và lưu lại, giờ hệ thống điện thoại không bị thay đổi. Biểu tượng quốc gia của từng cấu hình vẫn hiển thị trong danh sách.",
+   "th": "โซนเวลาต่อโปรไฟล์: ค่าเริ่มต้นจากประเทศของคอนฟิก WireGuard สามารถเปลี่ยนแปลงและบันทึกได้ โดยนาฬิการะบบของโทรศัพท์จะไม่ถูกเปลี่ยน ธงของแต่ละคอนฟิกจะยังคงแสดงอยู่บนรายการ",
+   "ms": "Zon masa setiap profil: lalai daripada negara konfigurasi WireGuard, boleh diubah dan disimpan, jam sistem telefon tidak diubah. Bendera setiap konfigurasi kekal kelihatan dalam senarai.",
+   "fil": "Timezone bawat profile: default mula sa bansa ng WireGuard config, puwedeng baguhin at ise-save, hindi binabago ang oras ng system ng telepono. Makikita pa rin ang watawat ng bawat config sa listahan.",
+   "zh-Hans": "每个配置文件的时区：默认继承 WireGuard 配置文件所属国家，支持修改并保存，不会更改手机系统时间。各配置文件的国旗在列表中保持可见。",
+   "zh-Hant": "每個個人檔案的時區：預設使用 WireGuard 設定的國家/地區，可進行更改並儲存，手機系統時間不會被修改。每個設定的國旗會繼續顯示在列表中。",
+   "ja": "プロファイルごとのタイムゾーン：WireGuard 設定の国からデフォルトで設定され、変更して保存できます。スマートフォンのシステム時刻は変更されません。各設定の国旗はリストに引き続き表示されます。",
+   "ko": "프로필별 시간대: WireGuard 설정 국가를 기본값으로 하며, 변경 및 저장 가능하며 휴대폰 시스템 시간은 변경되지 않습니다. 각 설정의 국기는 목록에서 계속 표시됩니다.",
+   "hi": "प्रति प्रोफ़ाइल समय क्षेत्र: WireGuard कॉन्फ़िगरेशन देश से डिफ़ॉल्ट, बदला और सहेजा जा सकता है, फ़ोन की सिस्टम घड़ी नहीं बदली जाती। लिस्टिंग में प्रत्येक कॉन्फ़िगरेशन का झंडा दिखाई देता रहता है।",
+   "bn": "প্রতি প্রফাইলের সময় অঞ্চল: ওয়্যারগার্ড কনফিগারেশনের দেশ থেকে ডিফল্ট হিসেবে আসে, পরিবর্তন ও সংরক্ষণ করা যায়, ফোনের সিস্টেমের সময় পরিবর্তন হয় না। তালিকাটিতে প্রতিটি কনফিগারেশনের পতাকা দৃশ্যমান থাকে।",
+   "my": "ပရိုไฟล์အလိုက် အချိန်ဇုန်- WireGuard config နိုင်ငံမှ မူလအတိုင်းယူသည်၊ ပြောင်းလဲ၍ သိမ်းဆည်းနိုင်ပြီး ဖုန်းစနစ်နာရီ မပြောင်းလဲပါ။ config တိုင်း၏ အလံများကို စာရင်းတွင် ဆက်လက်မြင်ရမည်။",
+   "km": "តំបន់ពេលវេលា لكلប្រវត្តិរូប៖ ជាលំនាំដើមពីប្រទេសកំណត់រចនាសម្ព័ន្ធ WireGuard អាចផ្លាស់ប្តូរ និងរក្សាទុក ម៉ោងប្រព័ន្ធទូរស័ព្ទមិនត្រូវបានផ្លាស់ប្តូរទេ។ ទង់ជាតិរបស់កំណត់រចនាសម្ព័ន្ធនីមួយៗនៅតែអាចមើលឃើញក្នុងបញ្ជី។"
   },
-  "tandaTangan": "LJfUdcLUNuIkLTw1ObjnQ5pd3tXR4tmC911kY8qTIROpMoG5WLvchwHK1MG43wDOsB0XSnOQaONOy71CwfFMp8SLl/1yxjONLzFkxRe36Kbh5ZvV6pMVEJ4P+NQ4/+yCtFusq99XLLJJTUAgAA1XUOR3kIm1RLU14cT2xlpy5Pzvgbv6gYXLWnb8ncQvAIuVGDvt6tWzEE7PVvCHSdeqQcRw7Hom4orJJnAFB3rmw996TaMPOlrRdkhzo3RVk7rbnRynTICq27KHR9TiOd2kHrTSXT75iW8x0zjAH43r7YWNRoac81eVgDc0hqzQjRfdFzcmx2lDfkwOTlVWeh9nwA=="
+  "tandaTangan": "ASTTgBLHyjdFGLtS0z9g/OcWWjZuDw0qYWJjA6kcw9K5cYVb2QOwaK/2kZpQNCUaVsSAWT9F8AQI5IT2qgKLxyKDNaZiKAZpgcqpOKoYFfgMf3hTqc+HqpcUw/Ks/2K4cUYpfw/RfY2EUY/rly9Y0eGmf1upBRuthDBpzOp+ScGf0bfGV9XAUOLGNjkOZXVLKEMaVHq3/QTfqHPnNu10ROZrWuBpGWaYLgCV73vOpFAK0eiHfZ+u/blCogimu5HkE9h27NKw+/K5opqYR1U4bALRLD6yD20QYBfEKDCrNc0LVxQhdUTVtlymPmoFoqWkU9zrocHNL82DKw3tYk6YcQ=="
  }
 }
