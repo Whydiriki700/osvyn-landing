@@ -22,5 +22,29 @@
    "km": "ភាពស្ថិតស្ថេរ៖ ទំហំកំណត់នៃការនាំចូលការកំណត់រចនាសម្ព័ន្ធ WireGuard, ការអាប់ដេតស្វ័យប្រវត្តិមានសុវត្ថិភាពពេលបិទំព័រ, ការជូនដំណឹងអំពី Pool នៅតែស្ងាត់, ទំព័រដើមបណ្តាញមានទង់ជាតិ និងតំបន់ពេលវេលានៅដដែល។"
   },
   "tandaTangan": "B2aGEbL26IJBtZKJbJhkT2BqPmeLILt1d865zgIk9VXs2y+DP+FU0z/CFAdlpxt+nAlQ6uxud1Znu1DRV0l1pax6RibMW/BZlqNr2szqsh6cLQlJeQx02Kbn+UPfDvY/4IsAT3QMvJ9gg/C+oi/icIgbsTkF+X2WG5eGKzuHh8peTSH9M9KA/spd2OQRJDsFsfuFu6pP3TyspoBbjfgoMxDz1AIj6UWW5n7fRF8QrTA30vOscRwhDciviVM6ZSzbxLGbM9ciX74gFONk6bBGjDnHgppDKfS07QP7iCOVGpkmOLCQgGE0rLcrMzbKzI6Syv8iJm+i2co4NRFnPXzDjg=="
+ },
+ "gratis": {
+  "versionName": "1.9.10",
+  "versionCode": 47,
+  "url": "https://drive.google.com/uc?export=download&id=1shnOGHxtgKdLSVGEvsge-CkDxgM7jyfb",
+  "sha256": "74c45043c5804ec6538e5b628a8e5344fb7747d51d0781596b72f4ee54c63d84",
+  "ukuran": 1407660,
+  "catatan": {
+   "id": "Stabilitas: batas ukuran impor config WireGuard, update otomatis aman saat halaman ditutup, notifikasi Pool tetap sunyi, dashboard Jaringan bendera dan timezone utuh.",
+   "en": "Stability: WireGuard config import size limit, safe auto-update when page is closed, Pool notifications remain silent, Network dashboard flags and timezones intact.",
+   "vi": "Độ ổn định: giới hạn kích thước nhập cấu hình WireGuard, tự động cập nhật an toàn khi đóng trang, thông báo Pool vẫn im lặng, bảng điều khiển Mạng giữ nguyên cờ và múi giờ.",
+   "th": "ความเสถียร: จำกัดขนาดการนำเข้า config WireGuard, อัปเดตอัตโนมัติอย่างปลอดภัยเมื่อปิดหน้าเว็บ, การแจ้งเตือน Pool ยังคงเงียบ, แดชบอร์ด Jaringan ธงและโซนเวลาสมบูรณ์",
+   "ms": "Kestabilan: had saiz import konfigurasi WireGuard, kemas kini automatik selamat apabila halaman ditutup, pemberitahuan Pool kekal senyap, papan pemuka Rangkaian bendera dan zon masa utuh.",
+   "fil": "Katatagan: limitasyon sa laki ng pag-import ng config ng WireGuard, ligtas na awtomatikong pag-update kapag sarado ang pahina, tahimik pa rin ang mga notification ng Pool, buo ang mga bandila at timezone sa dashboard ng Network.",
+   "zh-Hans": "稳定性：WireGuard 配置导入大小限制，页面关闭时安全自动更新，Pool 通知保持静默，网络仪表板的旗帜和时区保持完整。",
+   "zh-Hant": "穩定性：WireGuard 設定匯入大小限制、頁面關閉時安全自動更新、Pool 通知保持靜音、網路儀表板旗標與時區完整。",
+   "ja": "安定性: WireGuard設定インポートサイズ制限、ページクローズ時の安全な自動アップデート、プール通知のサイレント維持、ネットワークダッシュボードのフラグとタイムゾーンの保持。",
+   "ko": "안정성: WireGuard 설정 가져오기 크기 제한, 페이지 닫힐 때 안전한 자동 업데이트, 풀 알림 무음 유지, 네트워크 대시보드 국기와 시간대 온전함.",
+   "hi": "स्थिरता: WireGuard कॉन्फ़िगरेशन आयात आकार सीमा, पृष्ठ बंद होने पर सुरक्षित स्वचालित अपडेट, पूल सूचनाएँ शांत रहती हैं, नेटवर्क डैशबोर्ड झंडा और समय क्षेत्र बरकरार हैं।",
+   "bn": "স্থায়িত্ব: ওয়্যারগার্ড কনফিগ আমদানির সাইজ লিমিট, পেজ বন্ধ থাকা অবস্থায় নিরাপদ অটো-আপডেট, পুল নোটিফিকেশন সাইলেন্ট রাখা, নেটওয়ার্ক ড্যাশবোর্ডে ফ্লাগ এবং টাইমজোন অক্ষুণ্ণ।",
+   "my": "တည်ငြိမ်မှု: WireGuard config တင်သွင်းမှု အရွယ်အစား ကန့်သတ်ချက်၊ စာမျက်နှာပိတ်ထားစဉ် အလိုအလျောက် အပ်ဒိတ်လုပ်ခြင်း ဘေးကင်းခြင်း၊ Pool အကြောင်းကြားချက်များ ဆိတ်ဆงနေခြင်း၊ ကွန်ရက် ဒက်ရှ်ဘอร์ด အလံနှင့် အချိန်ဇုန် အပြည့်အစုံ။",
+   "km": "ភាពស្ថិតស្ថេរ៖ ទំហំកំណត់នៃការនាំចូលការកំណត់រចនាសម្ព័ន្ធ WireGuard, ការអាប់ដេតស្វ័យប្រវត្តិមានសុវត្ថិភាពពេលបិទំព័រ, ការជូនដំណឹងអំពី Pool នៅតែស្ងាត់, ទំព័រដើមបណ្តាញមានទង់ជាតិ និងតំបន់ពេលវេលានៅដដែល។"
+  },
+  "tandaTangan": "VQQd/3bm3aBI63vhoyrozfAH4BrzAXHoz80LuW3gRwbR0VcgMaPS9huN6yS9QMEQmaDeTJtD6EDXdFdwEWympKMEW7QNc3DZ7bJaa9QAqCzlOu2J+Ef73uyCFZd4dYA0zmtIbsnpwt+IlT9KS/G9lnRJr53ejfyjuxl8dJeHXOQQQsOIkW8LKyvOw5hJbZQereoT1xOEIKmQz17yAGrGcQf7v4RweUbmQ0pY62ORiKLuIQMG3CJ01D/FgbbzdBYkuo98wYj++kgUJ9YCI4S7V0Eqs26BqGx+CIZF1BFvMzeS3Of5d5CS81+YSopkWfzhSBj3AK/ppASedzRwy3lXWw=="
  }
 }
